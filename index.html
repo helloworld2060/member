@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>About – helloworld</title>
+<title>helloworld</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -93,11 +93,11 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./about.html" aria-current="page"> 
+    <a class="nav-link" href="./about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
 </ul>
@@ -116,11 +116,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#关于我" id="toc-关于我" class="nav-link active" data-scroll-target="#关于我">关于我</a></li>
-  <li><a href="#个人简介" id="toc-个人简介" class="nav-link" data-scroll-target="#个人简介">个人简介</a></li>
-  <li><a href="#教育背景" id="toc-教育背景" class="nav-link" data-scroll-target="#教育背景">教育背景</a></li>
-  <li><a href="#技术栈" id="toc-技术栈" class="nav-link" data-scroll-target="#技术栈">技术栈</a></li>
-  <li><a href="#环境信息工程" id="toc-环境信息工程" class="nav-link" data-scroll-target="#环境信息工程">环境信息工程</a></li>
+  <li><a href="#欢迎来到我的主页" id="toc-欢迎来到我的主页" class="nav-link active" data-scroll-target="#欢迎来到我的主页">欢迎来到我的主页</a>
+  <ul class="collapse">
+  <li><a href="#关于我" id="toc-关于我" class="nav-link" data-scroll-target="#关于我">关于我</a></li>
+  <li><a href="#技能" id="toc-技能" class="nav-link" data-scroll-target="#技能">技能</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -129,7 +129,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">About</h1>
+<h1 class="title">helloworld</h1>
 </div>
 
 
@@ -146,42 +146,27 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="关于我" class="level1">
-<h1>关于我</h1>
-</section>
-<section id="个人简介" class="level1">
-<h1>个人简介</h1>
+<section id="欢迎来到我的主页" class="level1">
+<h1>欢迎来到我的主页</h1>
+<section id="关于我" class="level2">
+<h2 class="anchored" data-anchor-id="关于我">关于我</h2>
 <ul>
-<li>我是资源环境信息工程专业的学生，目前对数据科学、机器学习在环境领域的应用充满热情。通过本课程的学习，我掌握了使用 Quarto 创建动态文档和网页的基本技能，能够将代码、数据和文字叙述有机地结合起来，生成专业的技术报告和交互式文档。</li>
+<li>学号：2025303110128</li>
+<li>专业：资源环境信息工程</li>
+<li>兴趣：数据分析、机器学习</li>
 </ul>
 </section>
-<section id="教育背景" class="level1">
-<h1>教育背景</h1>
+<section id="技能" class="level2">
+<h2 class="anchored" data-anchor-id="技能">技能</h2>
 <ul>
-<li><p>本科：资源环境信息工程（主修）</p></li>
-<li><p>相关课程：地理信息系统与遥感/环境数据分析/机器学习基础/统计建模/数据库管理系统</p></li>
+<li>R 语言</li>
+<li>Python</li>
+<li>Quarto This is a Quarto website.</li>
 </ul>
-</section>
-<section id="技术栈" class="level1">
-<h1>技术栈</h1>
-<ul>
-<li><p>数据分析</p></li>
-<li><p>R语言：熟练使用 tidyverse 套件（ggplot2, dplyr, tidyr）进行数据清洗、可视化和分析</p></li>
-<li><p>Python：掌握 Pandas, NumPy, Matplotlib, Scikit-learn 等数据分析与科学计算库</p></li>
-<li><p>SQL：能够编写复杂的查询语句进行数据提取和聚合</p></li>
-</ul>
-</section>
-<section id="环境信息工程" class="level1">
-<h1>环境信息工程</h1>
-<ul>
-<li><p>遥感图像处理与解译</p></li>
-<li><p>地理信息系统（GIS）分析与制图</p></li>
-<li><p>环境模型构建与模拟</p></li>
-<li><p>空间数据分析</p></li>
-</ul>
-<p>About this site</p>
+<p>To learn more about Quarto websites visit <a href="https://quarto.org/docs/websites" class="uri">https://quarto.org/docs/websites</a>.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -258,7 +243,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/helloworld2060\.github\.io\/member\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
