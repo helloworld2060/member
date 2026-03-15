@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "helloworld",
+    "section": "",
+    "text": "学号：2025303110128\n专业：资源环境信息工程\n兴趣：数据分析、机器学习\n\n\n\n\n\nR 语言\nPython\nQuarto This is a Quarto website.\n\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "helloworld",
+    "section": "",
+    "text": "学号：2025303110128\n专业：资源环境信息工程\n兴趣：数据分析、机器学习"
+  },
+  {
+    "objectID": "index.html#技能",
+    "href": "index.html#技能",
+    "title": "helloworld",
+    "section": "",
+    "text": "R 语言\nPython\nQuarto This is a Quarto website.\n\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "关于我\n\n\n个人简介\n\n我是资源环境信息工程专业的学生，目前对数据科学、机器学习在环境领域的应用充满热情。通过本课程的学习，我掌握了使用 Quarto 创建动态文档和网页的基本技能，能够将代码、数据和文字叙述有机地结合起来，生成专业的技术报告和交互式文档。\n\n\n\n教育背景\n\n本科：资源环境信息工程（主修）\n相关课程：地理信息系统与遥感/环境数据分析/机器学习基础/统计建模/数据库管理系统\n\n\n\n技术栈\n\n数据分析\nR语言：熟练使用 tidyverse 套件（ggplot2, dplyr, tidyr）进行数据清洗、可视化和分析\nPython：掌握 Pandas, NumPy, Matplotlib, Scikit-learn 等数据分析与科学计算库\nSQL：能够编写复杂的查询语句进行数据提取和聚合\n\n\n\n环境信息工程\n\n遥感图像处理与解译\n地理信息系统（GIS）分析与制图\n环境模型构建与模拟\n空间数据分析\n\nAbout this site"
+  }
+]
